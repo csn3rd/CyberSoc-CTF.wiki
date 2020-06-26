@@ -1,4 +1,10 @@
-Welcome to the wiki! These are my answers to the CyberSoc | Cyber Detective CTF
+## Welcome to the wiki!
+
+![](https://ctf.cybersoc.wales/themes/core/static/img/logo.png)
+
+Cyber Detective CTF is an OSINT-focussed CTF created by the Cyber Security Society at Cardiff University. There are 40 challenges across 3 streams: General Knowledge, Life Online, and Evidence Investigation.
+
+## These are my answers to the CyberSoc | Cyber Detective CTF!
 
 |  Problem Name | Points | Description | Answer |
 | :--- | :--- | :--- | :--- |
