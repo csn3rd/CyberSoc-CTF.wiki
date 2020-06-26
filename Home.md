@@ -30,7 +30,7 @@ Cyber Detective CTF is an OSINT-focussed CTF created by the Cyber Security Socie
 |  Life Online | partytime | 400 | 57 |
 |  Life Online | leaveamessage | 1000 | 07908432901 |
 |  Evidence Investigation | dvla | 250 | Ford June |
-|  Evidence Investigation | connectionrefused | 300 | IceCTF{Th3y'11_n3v4r_f1|\|d_m4h_fl3g_1n_th3_p45t} |
+|  Evidence Investigation | connectionrefused | 300 | IceCTF{Th3y'11_n3v4r_f1\|\\\|d_m4h_fl3g_1n_th3_p45t} |
 |  Evidence Investigation | chemtrails | 350 | 22B |
 |  Evidence Investigation | bigbrother | 350 | Belgium |
 |  Evidence Investigation | balancethebooks | 400 | 102.3 |
